@@ -5,3 +5,4 @@ Para fazer essa automatização, vamos utilizar o **Google Apps Scripts** que é
 
 Nesse script em especifico, vamos utilizar a classe **SpreadsheetApp** cuja a documentação pode ser achada aqui: https://developers.google.com/apps-script/reference/spreadsheet/spreadsheet-app
 
+O funcionamento do script é bem simples, ele vai olhar todas as linhas da planilha e criar o ticket para cada linha que não tiver o valor **created** na coluna **Ticket Status**. Se o script conseguir criar com sucesso o ticket, a coluna **Task url** vai ser atualizada com a url do ticket e a coluna *Ticket status* vai ser atualizada com o valor **created** para evitar a criação de tasks duplicadas caso o script for executado novamente.
