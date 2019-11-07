@@ -46,7 +46,7 @@ var headers = {
   }
 ```
 
-Todas os campos que o script vai preencher no ticket estão definidos pela variavel **ticketData**
+Todas os campos que o script vai preencher no ticket estão definidos na variavel **ticketData**
 ```
 var ticketData = 
   {
