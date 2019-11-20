@@ -4,7 +4,7 @@ Esse token é necessário pois é com ele que vamos gerar o basic authentication
 https://confluence.atlassian.com/cloud/api-tokens-938839638.html
 
 ### Configuração google sheet
-Para configurar uma planilha para usar um script eu sugiro a ler um pouco da documentação que pode ser encontrada aqui: https://developers.google.com/apps-script/overview.
+Para configurar uma planilha para usar um script, eu sugiro ler um pouco da documentação que pode ser encontrada aqui: https://developers.google.com/apps-script/overview.
 
 ### Configuração do script
 Dentro do arquivo **ticketcreation.gs** existem algumas variáveis cujo os valores precisam ser trocados para que tudo funcione corretamente.
