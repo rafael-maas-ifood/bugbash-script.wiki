@@ -1,5 +1,5 @@
 ### Configuração jira
-A primeira coisa a se fazer para utilizar a rest API do jira, é gera um token.
+A primeira coisa a se fazer para utilizar a rest API do jira, é gerar um token.
 Esse token é necessário pois é com ele que vamos gerar o basic authentication da nossa request.
 https://confluence.atlassian.com/cloud/api-tokens-938839638.html
 
